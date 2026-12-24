@@ -67,6 +67,7 @@ Research and open-source systems designed specifically for clinical, biomedical,
 | [MedAgent-Pro](https://github.com/jinlab-imvr/MedAgent-Pro) | Multimodal diagnosis | Evidence-based agentic workflow for multimodal medical diagnosis with specialized tool agents. |
 | [MedAgentSim](https://github.com/MAXNORM8650/MedAgentSim) | Clinical simulation | Self-evolving doctor, patient, and measurement agents for dynamic diagnostic interactions. |
 | [MedAgents](https://github.com/gersteinlab/MedAgents) | Medical QA/reasoning | Multidisciplinary collaboration framework for zero-shot medical reasoning. |
+| [MedResearch AI](https://medresearch-ai.org/) | Biomedical research (2026) | Hosted research system with MedDiscovery for candidate hypotheses and Hypothesis Hub for discussion; not a clinical decision tool. |
 | [Meissa](https://github.com/Schuture/Meissa) | Offline multimodal medical agents | Lightweight 4B medical agentic model trained on structured trajectories for radiology, pathology, and clinical reasoning. |
 | [TxAgent](https://github.com/mims-harvard/TxAgent) | Therapeutic reasoning | Treatment recommendation agent using multi-step reasoning and biomedical tool integration. |
 
